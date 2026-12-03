@@ -1,0 +1,63 @@
+/* стили для кнопки очистить */
+.clear {
+    background-color: rgb(255, 60, 60);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 8px;
+    transition: background-color 0.3s linear;
+}
+
+/* псевдокласс для изменения цвета при наведении курсора на кнопку очистки */
+.clear:hover {
+    background-color: rgb(45, 156, 45);
+}
+
+/* стили для поля ввода */
+.input-field {
+    width: 550px;
+    height: 25px;
+}
+
+/* стили для кнопки добавления */
+.add-case {
+    background-color: rgba(65, 65, 218, 0.789);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 8px;
+}
+
+/* стили для блока с делом */
+.block-default {
+    max-width: 660px;
+    border: 1px solid black;
+    border-radius: 2px;
+    padding: 5px;
+    margin-top: 5px;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* стили для блока при нажатии на кнопку "Готово" */
+.block-done {
+    background-color: rgb(192, 251, 192);
+}
+
+/* стили для кнопки "Готово" */
+.btn-done {
+    background-color: rgb(6, 146, 6);
+    color: white;
+    border: none;
+    border-radius: 2px;
+    padding: 5px;
+}
+
+/* стили для кнопки "Удалить" */
+.btn-del {
+    background-color: rgb(250, 48, 48);
+    color: white;
+    border: none;
+    border-radius: 2px;
+    padding: 5px;
+}
